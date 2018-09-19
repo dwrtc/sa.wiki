@@ -9,5 +9,5 @@
     * Issue is probably performance
     * We defined a laptop as a minimal platform, but not powerful machines
   * Set up project
-  * Check distribution method: `[Flatpak](https://flatpak.org/)`, [AppImage](https://appimage.org/)
+  * Check distribution method: [Flatpak](https://flatpak.org/), [AppImage](https://appimage.org/)
 
