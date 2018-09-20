@@ -1,3 +1,10 @@
+# September 20
+
+* We checked codecs and such, and we found out that we wouldn't like implementing a (Java) GUI and send/receive media streams etc.
+* We'd rather use WebRTC for that, but implement the signalling plane ourselves
+* We came to the conclusion, that we could split this up. Priority 1: implement signalling plane (prepare both clients for an upcoming connection, exchange connection details, etc). Priority 2: maybe start the actual connection over this network
+  * There are some drawings to understand this idea further, but they're not yet ready
+
 # September 19
 
 * Kickoff
