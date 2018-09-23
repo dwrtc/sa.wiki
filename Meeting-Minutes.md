@@ -5,9 +5,10 @@ Present:
 
 Open questions:
 * Has the front page to be exactly as in the template?
-* What's the specific project description?
+* What's the specific project description (do we include an evaluation)?
 * How granular do we have to track time? Is hours/category (~5) ok?
 * Use Kotlin instead of Java?
+* Is it OK to do the thesis in English?
 
 # September 20
 
