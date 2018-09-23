@@ -7,6 +7,7 @@ Open questions:
 * Has the front page to be exactly as in the template?
 * What's the specific project description?
 * How granular do we have to track time? Is hours/category (~5) ok?
+* Use Kotlin instead of Java?
 
 # September 20
 
