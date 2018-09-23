@@ -1,5 +1,8 @@
 # September 26
 
+Present:
+* Project idea
+
 Open questions:
 * Has the front page to be exactly as in the template?
 * What's the specific project description?
