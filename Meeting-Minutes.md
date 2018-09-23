@@ -1,3 +1,9 @@
+# September 26
+
+Open questions:
+* Has the front page to be exactly as in the template?
+* What's the specific project description?
+
 # September 20
 
 * We checked codecs and such, and we found out that we wouldn't like implementing a (Java) GUI and send/receive media streams etc.
