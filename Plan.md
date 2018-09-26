@@ -8,7 +8,7 @@
 
 ## Meeting Times
 
-We're meeting every Wednesday on 13:00 in Thomas's office 1.169. We're publishing the Meeting Minutes in INSERT MEETING MINUTES LINK.
+We're meeting every Wednesday on 13:00 in Thomas's office 1.169. We're publishing the [Meeting Minutes](https://github.com/thde/sa/wiki/Meeting-Minutes).
 
 ## Tasks
 
