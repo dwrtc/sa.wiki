@@ -1,5 +1,3 @@
-@thde found the following:
-
 # Dokumentationselemente
 Diese **Dokumentationselemente** müssen insbesondere die folgenden Angaben enthalten:
 * Anforderungen spezifiziert:
