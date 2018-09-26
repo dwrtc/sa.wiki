@@ -6,3 +6,56 @@
 
 Based on SE1 lecture "NF-SRS" by Farhad Mehta. In turn based on ISO 9126.
 
+## Functionality
+
+### Suitability
+
+### Accuracy
+
+### Interopability
+
+### Compliance
+
+### Security
+
+## Reliability
+
+### Maturity
+
+### Fault Tolerance
+
+### Recoverability
+
+## Usability
+
+### Understandability
+
+### Learnability
+
+### Operability
+
+## Efficiency
+
+### Time behavior
+
+### Resource behavior
+
+## Maintainability
+
+### Analysability
+
+### Changeability
+
+### Stability
+
+### Testability
+
+## Portability
+
+### Adaptability
+
+### Installability
+
+### Conformance
+
+### Replaceability
