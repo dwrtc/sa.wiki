@@ -17,6 +17,7 @@ Open questions:
 
 For next week:
 * Write some of the project management stuff
+* Design the architecture
 * Write a really basic POC
 
 # September 20
