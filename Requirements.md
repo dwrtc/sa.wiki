@@ -1,3 +1,3 @@
-# Function
+# Functional (Use Cases)
 
 # Non-functional
