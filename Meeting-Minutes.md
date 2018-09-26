@@ -2,13 +2,22 @@
 
 Present:
 * Project idea
+  * Sounds reasonable
 
 Open questions:
 * Has the front page to be exactly as in the template?
 * What's the specific project description (do we include an evaluation)?
+  * We'll get it later
 * How granular do we have to track time? Is hours/category (~5) ok?
+  * Do what you want
 * Use Kotlin instead of Java?
+  * Ok
 * Is it OK to do the thesis in English?
+  * Ok
+
+For next week:
+* Write some of the project management stuff
+* Write a really basic POC
 
 # September 20
 
