@@ -40,14 +40,26 @@ We're tracking time separately from the issues. We'll use 5 categories:
 
 # Methodology
 
-We're using an agile methodology. Basically, we've defined what phase each term week is in (they overlap on the edges). In those weeks, we'll work on the issues defined in the current phase(s). New issues are continuously added and worked on
+We're using an agile methodology. Basically, we've defined what phase each term week is in (they overlap on the edges). In those weeks, we'll work on the issues defined in the current phase(s). New issues are continuously added and worked on. The `master` branch would serve as the current working state.
 
 # Phases
 
-| TW    | 1     | 2     | 3    | 4    | 5     | 6     | 7     | 8    | 9     | 10    | 11    | 12   | 13    | 14    |
-| ----- | ----- | ----- | ---- | ---- | ----- | ----- | ----- | ---- | ----- | ----- | ----- | ---- | ----- | ----- |
-| From  | 17.09 | 24.09 | 1.10 | 8.10 | 15.10 | 22.10 | 29.10 | 5.11 | 12.11 | 19.11 | 26.11 | 3.12 | 10.12 | 17.12 |
-| Phase | K     | E     | E    | E, I | E, I  | I     | I     | I    | I     | I     | I     | I, Q | Q     | Q     |
+| TW   | Start | Phase |
+| ---- | ----- | ----- |
+| 1    | 17.09 | K     |
+| 2    | 24.09 | E     |
+| 3    | 1.10  | E     |
+| 4    | 8.10  | E, I  |
+| 5    | 15.10 | E, I  |
+| 6    | 22.10 | I     |
+| 7    | 29.10 | I     |
+| 8    | 5.11  | I     |
+| 9    | 12.11 | I     |
+| 10   | 19.11 | I     |
+| 11   | 26.11 | I     |
+| 12   | 3.12  | I, Q  |
+| 13   | 10.12 | Q     |
+| 14   | 17.12 | Q     |
 
 Key: K = Kickoff, E = Elaboration/Research, I = Implementation, Q = QA
 
