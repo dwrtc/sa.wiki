@@ -1,3 +1,13 @@
+# October 3
+
+Present:
+* Proof of Concept
+Ask:
+* SA mündliche Prüfung
+* sendDirect
+* new API examples?
+* API examples in general/"how to do X"
+
 # September 26
 
 Present:
