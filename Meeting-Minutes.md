@@ -4,11 +4,10 @@ Present:
 * Proof of Concept
 
 Ask:
-* SA mündliche Prüfung
-* sendDirect
-* new API examples?
-* API examples in general/"how to do X in TomP2P"
-* Brainstorming additional features
+* SA mündliche Prüfung - Thomas will take it out
+* sendDirect - found an example by other students
+* new API examples? API examples in general/"how to do X in TomP2P" - see a - use [these](https://github.com/tomp2p/TomP2P/tree/tomp2p-parent-5.0-Beta8/examples/src/main/java/net/tomp2p/examples)
+* Brainstorming additional features - we and Thomas will think about it
 
 # September 26
 
