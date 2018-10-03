@@ -7,7 +7,8 @@ Ask:
 * SA mündliche Prüfung
 * sendDirect
 * new API examples?
-* API examples in general/"how to do X"
+* API examples in general/"how to do X in TomP2P"
+* Brainstorming additional features
 
 # September 26
 
