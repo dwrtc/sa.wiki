@@ -8,6 +8,7 @@ Ask:
 * Automatic ports choosing?
 * Docker?
 * AwaitListener / Await?
+* Ideas for next steps?
 
 # October 3
 
