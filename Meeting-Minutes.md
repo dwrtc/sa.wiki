@@ -1,7 +1,13 @@
 # October 10
 
+Objective:
+* Signaling for WebRTC works until next week
+
 Ask:
 * `objectDataReply`/sendDirect: multiple listeners?
+* Automatic ports choosing?
+* Docker?
+* AwaitListener / Await?
 
 # October 3
 
