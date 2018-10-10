@@ -1,3 +1,8 @@
+# October 10
+
+Ask:
+* `objectDataReply`/sendDirect: multiple listeners?
+
 # October 3
 
 Present:
