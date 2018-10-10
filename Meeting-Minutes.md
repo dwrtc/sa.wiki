@@ -5,10 +5,16 @@ Objective:
 
 Ask:
 * `objectDataReply`/sendDirect: multiple listeners?
+  * multiple listeners are not supported, you have to write your own dispatcher
 * Automatic ports choosing?
+  * `ports(0)` should let TomP2P choose its own peer
 * Docker?
+  * TomP2P includes a mechanism that finds outer addresses. However, it may not work between multiple levels of NAT.
 * AwaitListener / Await?
+  * We shouldn't use those, but use addListener
 * Ideas for next steps?
+  * Polish GUI so we can have an example app
+  * Example app should also work over the Internet
 
 # October 3
 
@@ -16,10 +22,14 @@ Present:
 * Proof of Concept
 
 Ask:
-* SA mündliche Prüfung - Thomas will take it out
-* sendDirect - found an example by other students
-* new API examples? API examples in general/"how to do X in TomP2P" - see a - use [these](https://github.com/tomp2p/TomP2P/tree/tomp2p-parent-5.0-Beta8/examples/src/main/java/net/tomp2p/examples)
-* Brainstorming additional features - we and Thomas will think about it
+* SA mündliche Prüfung
+  * Thomas will take it out
+* sendDirect
+  * found an example by other students
+* new API examples? API examples in general/"how to do X in TomP2P" 
+  * use [these](https://github.com/tomp2p/TomP2P/tree/tomp2p-parent-5.0-Beta8/examples/src/main/java/net/tomp2p/examples)
+* Brainstorming additional features 
+  * we and Thomas will think about it
 
 For next week:
 * Tell if we're on track for having a proper solution in 2 weeks from now
