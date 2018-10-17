@@ -9,6 +9,8 @@ Ask:
   * 3 weeks deployments
   * 4 weeks polishing and more QA
   * seems quite pessimistic...
+* Could we put our bootstrap servers unter dsl.hsr.ch
+* Can we check if TomP2P is bootstrapped?
 
 # October 10
 
