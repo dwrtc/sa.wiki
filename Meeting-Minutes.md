@@ -1,3 +1,15 @@
+# October 17
+
+* Basic stuff seems done
+* Maybe a demo? But maybe we hit the demo effect, as usual (we also have a video for fallback)
+
+Ask:
+* We still have 10 weeks left. If we have a solution for deployment, is this all that needs to be done in this thesis?
+  * 3 weeks writing
+  * 3 weeks deployments
+  * 4 weeks polishing and more QA
+  * seems quite pessimistic...
+
 # October 10
 
 Objective:
