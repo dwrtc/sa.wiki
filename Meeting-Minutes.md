@@ -9,10 +9,11 @@ Ask:
   * 3 weeks deployments
   * 4 weeks polishing and more QA
   * seems quite pessimistic...
-    * ==> Thomas sees two engineering tasks left
+    * ==> Thomas sees some engineering tasks left
     * Deployment
     * Can we use TURN servers that are decentralized too (in a similar fashion)?
     * Can we make TURN more robust, e.g. when one goes down it automatically switches to another one? (otherwise, the call drops).
+    * After that, we'll see if there's more time left to do, but otherwise this is about the size expected.
 * Could we put our bootstrap servers under dsl.hsr.ch
   * Would be ok for Thomas, but we'd have administrative/technical challenges. We'll start doing this on our own and maybe move it later.
 * Can we check if TomP2P is bootstrapped?
