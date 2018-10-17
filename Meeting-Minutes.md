@@ -9,8 +9,14 @@ Ask:
   * 3 weeks deployments
   * 4 weeks polishing and more QA
   * seems quite pessimistic...
-* Could we put our bootstrap servers unter dsl.hsr.ch
+    * ==> Thomas sees two engineering tasks left
+    * Deployment
+    * Can we use TURN servers that are decentralized too (in a similar fashion)?
+    * Can we make TURN more robust, e.g. when one goes down it automatically switches to another one? (otherwise, the call drops).
+* Could we put our bootstrap servers under dsl.hsr.ch
+  * Would be ok for Thomas, but we'd have administrative/technical challenges. We'll start doing this on our own and maybe move it later.
 * Can we check if TomP2P is bootstrapped?
+  * When the future is awaited, it should display a status. Maybe related to https://github.com/dwrtc/dwrtc/issues/27 
 
 # October 10
 
