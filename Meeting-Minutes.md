@@ -4,7 +4,7 @@
 * Maybe a demo? But maybe we hit the demo effect, as usual (we also have a video for fallback)
 
 Ask:
-* We still have 10 weeks left. If we have a solution for deployment, is this all that needs to be done in this thesis?
+* We still have 10 weeks left (including this week). If we have a solution for deployment, is this all that needs to be done in this thesis?
   * 3 weeks writing
   * 3 weeks deployments
   * 4 weeks polishing and more QA
