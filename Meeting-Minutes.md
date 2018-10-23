@@ -1,3 +1,11 @@
+# October 23
+
+* Maybe show Futures?
+* Started writing
+
+Ask:
+* How should we do the shutdown? Current idea is best-effort with destructor/finalizer
+
 # October 17
 
 * Basic stuff seems done
