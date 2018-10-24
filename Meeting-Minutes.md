@@ -1,9 +1,10 @@
-# October 23
+# October 24
 
-* Maybe show Futures?
 * Started writing
 
 Ask:
+* Bachelor theses?
+* Code?
 * How should we do the shutdown? Current idea is best-effort with destructor/finalizer
 
 # October 17
