@@ -1,6 +1,7 @@
 # October 24
 
 * Started writing
+* Some refacorings
 
 Ask:
 * Bachelor theses?
