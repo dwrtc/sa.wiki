@@ -12,7 +12,12 @@ We're meeting every Wednesday on 13:00 in Thomas's office 1.169. We're publishin
 
 ## Tasks
 
-We're using Github Issues to track our tasks for the whole thesis. In those issues, you'll always find a Milestone specified, which specifies at what date it should be done. You'll find these under https://github.com/thde/sa/issues 
+We're using Github Issues to track our tasks for the whole thesis. You'll find these under
+
+* https://github.com/dwrtc/sa/issues for high-level issues for this SA
+* https://github.com/dwrtc/dwrtc/issues for code-level issues
+
+Both of these issue repos can be viewed together in this project dashboard: https://github.com/orgs/dwrtc/projects/1
 
 Also, we're using a Github Project. This mainly tracks the issue state
 
