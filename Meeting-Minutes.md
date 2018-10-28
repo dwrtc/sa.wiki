@@ -1,3 +1,8 @@
+# October 31
+
+* How can we avoid https://github.com/dwrtc/dwrtc/issues/54
+* Do we really need https://github.com/dwrtc/dwrtc/issues/52
+
 # October 24
 
 * Started writing
@@ -5,8 +10,11 @@
 
 Ask:
 * Bachelor theses?
-* Code?
+  * Thomas has some ideas
+* Code? 
+  * Yes, please send
 * How should we do the shutdown? Current idea is best-effort with destructor/finalizer
+  * Best-effort should be ok
 
 # October 17
 
