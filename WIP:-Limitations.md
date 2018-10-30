@@ -11,3 +11,7 @@ We do not take care of what information a user's browser will exchange during si
 # Fault Tolerance
 
 If the server crashes, you would need to reconnect and start a new signalling session (if you need further signaling).
+
+# Group messaging
+
+Todo
