@@ -1,5 +1,7 @@
 # October 31
 
+What do you think about the code?
+
 * How can we avoid https://github.com/dwrtc/dwrtc/issues/54
 * Do we really need https://github.com/dwrtc/dwrtc/issues/52
 * What about https://github.com/dwrtc/dwrtc/issues/59
