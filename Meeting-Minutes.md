@@ -2,6 +2,7 @@
 
 * How can we avoid https://github.com/dwrtc/dwrtc/issues/54
 * Do we really need https://github.com/dwrtc/dwrtc/issues/52
+* What about https://github.com/dwrtc/dwrtc/issues/59
 
 # October 24
 
