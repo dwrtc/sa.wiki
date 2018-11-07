@@ -1,10 +1,32 @@
+# Nov 7
+
+* What citation style should we use? Is [123] ok?
+* How do we cite properly? For paraphrasing, is a citation at the end of a paragraph ok?
+* What tense should we use for what parts of the thesis?
+
+# Nov 6 - Meeting with AnneMarie O'Neill
+
+(AnneMarie is an English lecturer at HSR Rapperswil)
+
+We approached AnneMarie with the topic of proofreading our study thesis. To see what our intended writing style is and what parts need improval, we sent AnneMarie the current state of our thesis.
+
+She proofread this version until our meeting and suggested some improvements:
+
+* Use a consistent tense
+* Do not use contractions in academic writing
+* Make sure citations are correct
+
 # October 31
 
 What do you think about the code?
+> Looks good!
 
 * How can we avoid https://github.com/dwrtc/dwrtc/issues/54
+  * TomP2P marks a peer as "non-reliable" when it detects issues with it. But this only applies to DHT operations. So, direct messages shouldn't be affected. 
 * Do we really need https://github.com/dwrtc/dwrtc/issues/52
+  * (Thomas replied to the issue directly)
 * What about https://github.com/dwrtc/dwrtc/issues/59
+  * non-issue to us, so we're leaving it at the moment
 
 # October 24
 
