@@ -3,6 +3,7 @@
 * What citation style should we use? Is [123] ok?
 * How do we cite properly? For paraphrasing, is a citation at the end of a paragraph ok?
 * What tense should we use for what parts of the thesis?
+* How should we cite Thomas? 
 
 # Nov 6 - Meeting with AnneMarie O'Neill
 
