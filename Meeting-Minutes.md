@@ -15,6 +15,7 @@ She proofread this version until our meeting and suggested some improvements:
 * Use a consistent tense
 * Do not use contractions in academic writing
 * Make sure citations are correct
+* Check quote marks (start marks seem to be the wrong way around)
 
 # October 31
 
