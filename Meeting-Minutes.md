@@ -4,6 +4,7 @@
 * How do we cite properly? For paraphrasing, is a citation at the end of a paragraph ok?
 * What tense should we use for what parts of the thesis?
 * How should we cite Thomas? 
+* TURN P2P doesn't seem feasible 
 
 # Nov 6 - Meeting with AnneMarie O'Neill
 
