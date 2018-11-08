@@ -1,10 +1,14 @@
 # Nov 7
 
 * What citation style should we use? Is [123] ok?
-* How do we cite properly? For paraphrasing, is a citation at the end of a paragraph ok?
-* What tense should we use for what parts of the thesis?
-* How should we cite Thomas? 
-* TURN P2P doesn't seem feasible 
+  * Yes
+* How should we cite Thomas?
+  * Just be consistent
+* TURN P2P doesn't seem feasible
+  * Other approaches, see issues
+  * https://github.com/dwrtc/sa/issues/37
+  * https://github.com/dwrtc/sa/issues/38
+  * https://github.com/dwrtc/sa/issues/39
 
 # Nov 6 - Meeting with AnneMarie O'Neill
 
