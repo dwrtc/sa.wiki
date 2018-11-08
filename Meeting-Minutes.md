@@ -25,9 +25,8 @@ She proofread this version until our meeting and suggested some improvements:
 
 # October 31
 
-What do you think about the code?
-> Looks good!
-
+* What do you think about the code?
+  * Looks good!
 * How can we avoid https://github.com/dwrtc/dwrtc/issues/54
   * TomP2P marks a peer as "non-reliable" when it detects issues with it. But this only applies to DHT operations. So, direct messages shouldn't be affected. 
 * Do we really need https://github.com/dwrtc/dwrtc/issues/52
