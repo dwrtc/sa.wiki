@@ -1,3 +1,13 @@
+# Nov 21
+
+* If TomP2P is bootstrapped, how does it react to further bootstrapping calls?
+  * What if a later bootstrap fails?
+  * What if a later bootstrap connects to a peer outside of the first bootstrapped network?
+
+# Nov 14
+
+We skipped this meeting since there were only updates and no questions
+
 # Nov 7
 
 * What citation style should we use? Is [123] ok?
