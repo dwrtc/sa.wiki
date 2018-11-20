@@ -6,6 +6,7 @@
 * Multiple interfaces
   * peer.peerAddress just finds a random one (seems to be the first in ifconfig)
   * how can we find the outermost peer address?
+  * is it possible by just using the peer id?
   * We found https://github.com/tomp2p/TomP2P/blob/4d14c79462ca919a1ac50f75de3321d4590c918e/examples/src/main/java/net/tomp2p/examples/ExampleDiscover.java#L83
     * Why do we have to specify ipAddress and port? That's exactly what we want to find out
   * Should we use discoverInterfaces and just use the first public one?
