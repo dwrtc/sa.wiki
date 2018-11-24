@@ -22,3 +22,5 @@ Now, the following happens:
 2. findClient just uses the peer address in the DHT
 
 This way, we have at least a chance of getting a correct peer address in the DHT. We just assume it to be true when connecting.
+
+We could also add this to the design decisions!
