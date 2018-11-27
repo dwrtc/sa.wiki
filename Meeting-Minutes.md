@@ -1,22 +1,16 @@
 # Nov 27
 
-* Aufgabenbeschreibung 
+* Aufgabenbeschreibung
+* DiscoverNetworks was used (addClient), but no ping on findClient
 
 # Nov 21
 
-* If TomP2P is bootstrapped, how does it react to further bootstrapping calls?
-  * What if a later bootstrap fails?
-  * What if a later bootstrap connects to a peer outside of the first bootstrapped network?
-  * => Bootstrapping in a later stage is supported. Should be done continously!
-* Multiple interfaces
-  * peer.peerAddress just finds a random one (seems to be the first in ifconfig)
-  * how can we find the outermost peer address?
-  * is it possible by just using the peer id?
-  * We found https://github.com/tomp2p/TomP2P/blob/4d14c79462ca919a1ac50f75de3321d4590c918e/examples/src/main/java/net/tomp2p/examples/ExampleDiscover.java#L83
-    * Why do we have to specify ipAddress and port? That's exactly what we want to find out
-  * Should we use discoverInterfaces and just use the first public one?
-  * Should we put all interfaces from discoverInterfaces in the DHT and on the sending side, try all of them out until one is ok?
-  * => It's recommended to discover your peer address from a well-known peer
+Discussion:
+* If TomP2P is bootstrapped, further, continuous bootstrap calls make sure the network stays intact
+  * When bootstrapping to a node outside the current DHT (or even to a node inside _another_ DHT), the current DHT is expanded
+* `peer.peerAddress` does not find external addresses
+  * Discover mechanisms should be used for finding these
+
 
 # Nov 14
 
@@ -24,15 +18,10 @@ We skipped this meeting since there were only updates and no questions
 
 # Nov 7
 
-* What citation style should we use? Is [123] ok?
-  * Yes
-* How should we cite Thomas?
-  * Just be consistent
-* TURN P2P doesn't seem feasible
-  * Other approaches, see issues
-  * https://github.com/dwrtc/sa/issues/37
-  * https://github.com/dwrtc/sa/issues/38
-  * https://github.com/dwrtc/sa/issues/39
+Discussion:
+* IEEE citation style of `[123` is ok
+* When citing T. Bocek, be consistent about the name
+* TURN P2P doesn't seem feasible, other approach presented (manipulation priority decision based on latency)
 
 # Nov 6 - Meeting with AnneMarie O'Neill
 
@@ -40,110 +29,78 @@ We skipped this meeting since there were only updates and no questions
 
 We approached AnneMarie with the topic of proofreading our study thesis. To see what our intended writing style is and what parts need improval, we sent AnneMarie the current state of our thesis.
 
-She proofread this version until our meeting and suggested some improvements:
+She proofread this version until our meeting and suggested detailed improvements. They can be summarized as:
 
 * Use a consistent tense
 * Do not use contractions in academic writing
-* Make sure citations are correct
 * Check quote marks (start marks seem to be the wrong way around)
 
 # October 31
 
-* What do you think about the code?
-  * Looks good!
-* How can we avoid https://github.com/dwrtc/dwrtc/issues/54
-  * TomP2P marks a peer as "non-reliable" when it detects issues with it. But this only applies to DHT operations. So, direct messages shouldn't be affected. 
-* Do we really need https://github.com/dwrtc/dwrtc/issues/52
-  * (Thomas replied to the issue directly)
-* What about https://github.com/dwrtc/dwrtc/issues/59
-  * non-issue to us, so we're leaving it at the moment
+Discussion:
+* Code looks good!
+* TomP2P includes a mechanism for marking a peer non-reliable. This only applies to DHT operations, which does not apply to https://github.com/dwrtc/dwrtc/issues/54
 
 # October 24
 
+Present:
 * Started writing
-* Some refacorings
+* Started small refactorings
 
-Ask:
-* Bachelor theses?
-  * Thomas has some ideas
-* Code? 
-  * Yes, please send
-* How should we do the shutdown? Current idea is best-effort with destructor/finalizer
-  * Best-effort should be ok
+Discussion:
+* Thomas has some ideas for a Bachelor thesis
+* Send source code/give repository access for first review
+* A best-effort shutdown of the TomP2P peer is ok
 
 # October 17
 
-* Basic stuff seems done
-* Maybe a demo? But maybe we hit the demo effect, as usual (we also have a video for fallback)
+Present: 
+* Project is running in principle (but still a lot of details)
+* Demo is shown
 
-Ask:
-* We still have 10 weeks left (including this week). If we have a solution for deployment, is this all that needs to be done in this thesis?
-  * 3 weeks writing
-  * 3 weeks deployments
-  * 4 weeks polishing and more QA
-  * seems quite pessimistic...
-    * ==> Thomas sees some engineering tasks left
-    * Deployment
-    * Can we use TURN servers that are decentralized too (in a similar fashion)?
-    * Can we make TURN more robust, e.g. when one goes down it automatically switches to another one? (otherwise, the call drops).
-    * After that, we'll see if there's more time left to do, but otherwise this is about the size expected.
-* Could we put our bootstrap servers under dsl.hsr.ch
-  * Would be ok for Thomas, but we'd have administrative/technical challenges. We'll start doing this on our own and maybe move it later.
-* Can we check if TomP2P is bootstrapped?
-  * When the future is awaited, it should display a status. Maybe related to https://github.com/dwrtc/dwrtc/issues/27 
+Discussion:
+* New task: can TURN servers be decentralized in a similar fashion? Could they employ failover mechanisms?
+* We could use dsl.hsr.ch as a domain, but we would face administrative and technical challenges. Therefore, we will use our own DNS servers and maybe move over to dsl.hsr.ch later
+* It is possible to check for the bootstrap status by reading the status of the Future
 
 # October 10
 
+Discussion:
+* multiple listeners on `objectDataReply` (started by `sendDirect` are not supported. Need to write our own dispatcher
+* `ports(0)` should let TomP2P choose its own port
+* TomP2P includes a mechanism to find public/outer addresses. It may not work with multiple levels of NAT, as is the case using Docker
+* Instead of using `await`, success/failure listeners should be added. Only `awaitListeners` in cases where it's absolutely required
+* Ideas for next steps:
+  * Polish GUI to use as an example app
+  * Example app should also work over the Internet 
+
 Objective:
 * Signaling for WebRTC works until next week
-
-Ask:
-* `objectDataReply`/sendDirect: multiple listeners?
-  * multiple listeners are not supported, you have to write your own dispatcher
-* Automatic ports choosing?
-  * `ports(0)` should let TomP2P choose its own peer
-* Docker?
-  * TomP2P includes a mechanism that finds outer addresses. However, it may not work between multiple levels of NAT.
-* AwaitListener / Await?
-  * We shouldn't use those, but use addListener
-* Ideas for next steps?
-  * Polish GUI so we can have an example app
-  * Example app should also work over the Internet
 
 # October 3
 
 Present:
 * Proof of Concept
 
-Ask:
-* SA mündliche Prüfung
-  * Thomas will take it out
-* sendDirect
-  * found an example by other students
-* new API examples? API examples in general/"how to do X in TomP2P" 
-  * use [these](https://github.com/tomp2p/TomP2P/tree/tomp2p-parent-5.0-Beta8/examples/src/main/java/net/tomp2p/examples)
-* Brainstorming additional features 
-  * we and Thomas will think about it
+Discussion:
+* T. Bocek will delete the oral exam part out the project description (only needed for Bachelor thesis)
+* We found examples for sendDirect by other students
+* Use [these](https://github.com/tomp2p/TomP2P/tree/tomp2p-parent-5.0-Beta8/examples/src/main/java/net/tomp2p/examples) as examples for "How to do X in TomP2P"
+* Brainstorming about additional features
 
 For next week:
-* Tell if we're on track for having a proper solution in 2 weeks from now
+* Tell if we're on track for creating a more robust solution in 2 weeks
 
 # September 26
 
 Present:
-* Project idea
-  * Sounds reasonable
+* Project idea => Sounds reasonable
 
-Open questions:
-* Has the front page to be exactly as in the template?
-* What's the specific project description (do we include an evaluation)?
-  * We'll get it later
-* How granular do we have to track time? Is hours/category (~5) ok?
-  * Do what you want
-* Use Kotlin instead of Java?
-  * Ok
-* Is it OK to do the thesis in English?
-  * Ok
+Discussion:
+* We will get the project description later
+* Time tracking categories and granularity is our decision
+* It is ok to use Kotlin instead of Java
+* It is ok to do the thesis in English
 
 For next week:
 * Write some of the project management stuff
@@ -152,21 +109,21 @@ For next week:
 
 # September 20
 
-* We checked codecs and such, and we found out that we wouldn't like implementing a (Java) GUI and send/receive media streams etc.
-* We'd rather use WebRTC for that, but implement the signalling plane ourselves
-* We came to the conclusion, that we could split this up. Priority 1: implement signalling plane (prepare both clients for an upcoming connection, exchange connection details, etc). Priority 2: maybe start the actual connection over this network
-  * There are some drawings to understand this idea further, but they're not yet ready
+* We checked codecs and we found out that we would rather not implement a (Java) GUI and send/receive media streams etc.
+* We would use use WebRTC for this, but implement the signaling plane ourselves
+* We came to the conclusion, that we can split this up. 
+  * Priority 1: implement signaling plane (prepare both clients for an upcoming connection, exchange connection details, etc)
+  * Priority 2: start the actual connection over this network
 
 # September 19
 
 * Kickoff
-* Discussed the scope of the project => should use TomP2P
-* "P2P Skype" is still an option and we're gonna have a look at that first
+* Discussed the scope of the project, we will use TomP2P
+* "P2P Skype" is still an option and we are evaluating this first
 * Until next week:
   * Check if OPUS and/or AV1 are candidates for a P2P Skype
-    * We didn't define if just audio or also video
-    * Issue is probably performance
-    * We defined a laptop as a minimal platform, but not powerful machines
+    * Issue is presumably performance
+    * Minimal platform: laptop
   * Set up project
   * Check distribution method: [Flatpak](https://flatpak.org/), [AppImage](https://appimage.org/)
 
