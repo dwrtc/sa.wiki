@@ -1,3 +1,7 @@
+# Nov 27
+
+* Aufgabenbeschreibung 
+
 # Nov 21
 
 * If TomP2P is bootstrapped, how does it react to further bootstrapping calls?
