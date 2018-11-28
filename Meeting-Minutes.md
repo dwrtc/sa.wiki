@@ -1,12 +1,13 @@
 # Nov 27
 
-* Aufgabenbeschreibung
-* DiscoverNetworks was used (addClient), but no ping on findClient
+* The project description will include the initial evaluation
+* DiscoverNetworks was used (addClient), but no ping on findClient since that led to deadlocks
+* Deployed TURN servers are not working yet. We will try another day to fix it. If we can't fix it, we'll write up the reasons
 
 # Nov 21
 
 Discussion:
-* If TomP2P is bootstrapped, further, continuous bootstrap calls make sure the network stays intact
+* If TomP2P is bootstrapped, further continuous bootstrap calls make sure the network stays intact
   * When bootstrapping to a node outside the current DHT (or even to a node inside _another_ DHT), the current DHT is expanded
 * `peer.peerAddress` does not find external addresses
   * Discover mechanisms should be used for finding these
