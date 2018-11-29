@@ -1,7 +1,8 @@
 # Dec 5
 
 * Should we add the API doc to the thesis doc, or can we just leave it in the README?
-* Titlepage?
+* Title page?
+* Discuss crash logs
 
 # Later entries
 
