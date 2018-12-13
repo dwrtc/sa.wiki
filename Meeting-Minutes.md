@@ -1,3 +1,7 @@
+# Dec 12
+
+* Meeting was skipped since we had a meeting with Thomas and a potential industry project lead.
+
 # Dec 5
 
 * Should we add the API doc to the thesis doc, or can we just leave it in the README?
