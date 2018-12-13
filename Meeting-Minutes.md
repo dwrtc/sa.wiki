@@ -1,6 +1,6 @@
 # Dec 12
 
-* Meeting was skipped since we had a meeting with Thomas and a potential industry project lead.
+* Meeting was skipped since we had a meeting with Thomas and a potential industry project lead for the Bachelor thesis
 
 # Dec 5
 
